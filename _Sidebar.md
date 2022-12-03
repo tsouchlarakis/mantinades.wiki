@@ -1,6 +1,6 @@
-## Table of Contents
+# Table of Contents
 
-### Complete Songs
+## Complete Songs
 
 - [Δε κάνω μπλιό μου όνειρα](<Δε κάνω μπλιό μου όνειρα>)
 - [Ερωτόκριτος και Αρετούσα](<Ερωτόκριτος και Αρετούσα>)
