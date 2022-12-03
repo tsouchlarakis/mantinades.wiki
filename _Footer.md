@@ -1,1 +1,1 @@
-Created by Andoni Sooklaris (2022).
+This wiki is the brainchild of Andoni Sooklaris, 2022
