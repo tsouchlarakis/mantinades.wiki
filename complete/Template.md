@@ -1,8 +1,6 @@
-# Title
-
 ## Recordings
 
-- 
+-
 
 ## Lyrics
 
@@ -17,52 +15,52 @@
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>  
+  <tr>
     <td></td>
     <td></td>
     <td></td>
