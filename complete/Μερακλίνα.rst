@@ -1,36 +1,63 @@
-## Recordings
+Recordings
+----------
 
-## Lyrics
+-
 
-<table border="0">
- <tr>
-    <td><b style="font-size:20px">Original</b></td>
-    <td><b style="font-size:20px">Translation</b></td>
-    <td><b style="font-size:20px">Notes</b></td>
- </tr>
- <tr>
-    <td>Ω Θε' μου πως ταιριάζουνε τα ρόδα με τα κρίνα<br>άντρα να πάρεις μερακλή γιατί είσαι μερακλίνα</td>
-    <td>Oh how they match, the roses with the lilies<br>You will take a Merakli, because you’re a Meraklina</td>
-    <td></td>
- </tr>
-  <tr>
-    <td>Εσύ είσαι διαφορετική [απ' τα / πω] λουλούδια όλα,<br>γι' αυτό να πάρεις μερακλή να σου ταιριάζει βιόλα</td>
-    <td>You are different from all the other flowers,<br>That’s why you should take a Merakli, to match you perfectly</td>
-    <td></td>
- </tr>
-   <tr>
-    <td>Χρυσάφι να σου στρώνουνε κι’απάνω να κοιμάσαι,<br>Άμα δεν πάρεις μερακλή αδικημένη θα’σαι!</td>
-    <td>Gold they would lay out for you and on it for you to sleep,<br>If you don’t take a merakli (as a husband), cheated you will have been!</td>
-    <td></td>
- </tr>
-   <tr>
-    <td>Ω μερακλίνα μου καρδιά και που να σε χαρίσω,<br>Να σου πηγαίνει όμορφα να μη σε χαραμίσω</td>
-    <td>Oh, my meraklina heart, where shall I give you?<br>So that it matches you nicely so that I don’t wreck you</td>
-    <td></td>
- </tr>
-   <tr>
-    <td>Μια μερακλίδικη καρδιά έχω περιουσία,<br>Και την έκανω στο βωμό της αγάπης σου θυσία</td>
-    <td>A merakli-type heart I have as my wealth,<br>And I make her on the altar of your love, a sacrifice.</td>
-    <td></td>
- </tr>
-</table>
+Lyrics
+------
+
+.. list-table::
+   :header-rows: 1
+
+   * - Original
+     - Translation
+
+   * - | Ω Θε' μου πως ταιριάζουνε
+       | τα ρόδα με τα κρίνα,
+       | άντρα να πάρεις μερακλή
+       | γιατί 'σαι μερακλίνα.
+     - | Oh how they match,
+       | the roses with the lilies
+       | You will take a Merakli,
+       | because you’re a Meraklina.
+
+   * - | Εσύ 'σαι διαφορετική
+       | απ' τα λουλούδια όλα,
+       | γι' αυτό να πάρεις μερακλή
+       | να σου ταιριάζει βιόλα.
+     - | You are different
+       | from all the other flowers,
+       | That’s why you should take a Merakli,
+       | to match you perfectly.
+
+   * - | Χρυσάφι να σου στρώνουνε
+       | κι επάνω να κοιμάσαι,
+       | άμα δεν πάρεις μερακλή
+       | αδικημένη θα 'σαι!
+     - | Gold they would lay out for you
+       | and on it for you to sleep,
+       | If you don’t take a merakli (as a husband),
+       | cheated you will have been!
+
+   * - | Ω μερακλίνα μου καρδιά
+       | και που να σε χαρίσω,
+       | να σου πηγαίνει όμορφα
+       | να μη σε χαραμίσω.
+     - | Oh, my meraklina heart
+       | where shall I give you?
+       | so that it matches you nicely
+       | so that I don’t wreck you.
+
+   * - | Μια μερακλίδικη καρδιά
+       | έχω περιουσία,
+       | και την έκανω στο βωμό
+       | της αγάπης σου θυσία.
+     - | A merakli-type heart
+       | I have as my wealth,
+       | and I make her on the altar
+       | of your love, a sacrifice.
+
+Sources
+-------
+
+1. Danaë Petroulakis

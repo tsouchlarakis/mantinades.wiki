@@ -1,36 +1,62 @@
-## Recordings
+Recordings
+----------
 
-- [Ιουλία Καραπατάκη & Σπύρος Χατζηαγγελάκης (2020)](https://www.youtube.com/watch?v=Y1mNu5iFwMg)
+- `Ιουλία Καραπατάκη & Σπύρος Χατζηαγγελάκης (2020) <https://www.youtube.com/watch?v=Y1mNu5iFwMg>`_
 
-## Lyrics
+Lyrics
+------
 
-<table border="0">
-  <tr>
-    <td><b style="font-size:20px">Original</b></td>
-    <td><b style="font-size:20px">Translation</b></td>
-  </tr>
-  <tr>
-    <td>Γίνε πουλί μου θάλασσα,<br>κι εγώ το ακρογιάλι,<br>να 'ρχεσαι με τα κύμματα,<br>στην εδική μου αγκάλη.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Αμυγδαλάκι τσάκισα,<br>και μέσα σε ζωγράφισα.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Ο μισεμός είναι καημός,<br>το έχε γεια είναι ζάλη,<br>και το καλώς ορίσατε,<br>είναι χαρά μεγάλη.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Θάλασσα κι αλμυρό νερό,<br>να σου κακιώσω δε μπορώ.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Σταλαγματιά σταλαγματιά,<br>το μάρμαρο τρυπιέται,<br>κι αγάπη που δεν παίρνεται,<br>δεν πρέπει ν' αγαπιέται.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Θαλασσα θαλασσάκι μου,<br>και φέρε το πουλάκι μου,<br>Θάλασσα κι αλμυρό νερό,<br>να σου κακιώσω δε μπορώ.</td>
-    <td></td>
-  </tr>
-</table>
+.. list-table::
+   :header-rows: 1
+
+   * - Original
+     - Translation
+
+   * - | Γίνε πουλί μου θάλασσα
+       | κι εγώ το ακρογιάλι,
+       | να 'ρχεσαι με τα κύμματα
+       | στην εδική μου αγκάλη.
+     - | Become my bird, sea
+       | and I the shore,
+       | so you come with the waves
+       | into my own embrace.
+
+   * - | Αμυγδαλάκι τσάκισα,
+       | και μέσα σε ζωγράφισα.
+     - | An almond I cracked,
+       | and painted you inside.
+
+   * - | Ο μισεμός είναι καημός
+       | το έχε γεια είναι ζάλη,
+       | και το καλώς ορίσατε
+       | είναι χαρά μεγάλη.
+     - | Hatred is sorrow
+       | it's pain, it's dizziness,
+       | and the welcome
+       | is a great joy.
+
+   * - | Θάλασσα κι αλμυρό νερό,
+       | να σου κακιώσω δε μπορώ.
+     - | Sea and salty water,
+       | to be mad at you I can't.
+
+   * - | Σταλαγματιά σταλαγματιά
+       | το μάρμαρο τρυπιέται,
+       | κι αγάπη που δεν παίρνεται
+       | δεν πρέπει ν' αγαπιέται.
+     - | Drop by drop
+       | the marble is pierced,
+       | and love that is not taken
+       | should not be loved.
+
+   * - | Θαλασσα, θαλασσάκι μου
+       | και φέρε το πουλάκι μου,
+       | Θάλασσα κι αλμυρό νερό
+       | να σου κακιώσω δε μπορώ.
+     - | Sea, my little sea
+       | and bring my bird,
+       | sea and salty water
+       | to be mad at you I can't.
+
+Sources
+-------

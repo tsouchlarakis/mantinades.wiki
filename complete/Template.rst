@@ -1,60 +1,30 @@
-## Recordings
+Recordings
+----------
 
--
+- `Recording name <URL>`_
 
-## Lyrics
+Lyrics
+------
 
-<table border="0">
-  <tr>
-    <td><b style="font-size:20px">Original</b></td>
-    <td><b style="font-size:20px">Translation</b></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+.. list-table::
+   :header-rows: 1
 
-## Sources
+   * - Original
+     - Translation
 
-1.
+   * - | Ένα
+       | δύο,
+       | τρία
+       | τέσσερα.
+     - | One
+       | two,
+       | three
+       | four.
+
+   * - ...
+
+Sources
+--------
+
+1. Bare URL here
+2. ...

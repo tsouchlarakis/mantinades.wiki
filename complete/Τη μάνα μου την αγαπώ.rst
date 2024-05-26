@@ -1,24 +1,36 @@
-## Recordings
+Recordings
+----------
 
-- [Νίκος Καρκάνης (2022)](https://www.youtube.com/watch?v=7xCwNRJkJzk)
+- `Νίκος Καρκάνης (2022) <https://www.youtube.com/watch?v=7xCwNRJkJzk>`_
 
-## Lyrics
+Lyrics
+------
 
-<table border="0">
-  <tr>
-    <td><b style="font-size:20px">Original</b></td>
-    <td><b style="font-size:20px">Translation</b></td>
-  </tr>
-  <tr>
-    <td>Τη μάνα μου την αγαπώ,<br>γιατί πονεί για μένα,<br>μα όχι αγάπη μου γλυκιά,<br>όσο αγαπώ εσένα.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Μα 'γώ μικρή μου σ’ αγαπώ,<br>μα 'σύ δεν το κατέχεις,<br>να 'θελα σου το πει κανείς,<br>Φίλο θελά τον έχεις.</td>
-    <td></td>
-  </tr>
-</table>
+.. list-table::
+   :header-rows: 1
 
-## Sources
+   * - Original
+     - Translation
+
+   * - | Τη μάνα μου την αγαπώ
+       | γιατί πονεί για μένα,
+       | μα όχι, αγάπη μου γλυκιά,
+       | όσο αγαπώ εσένα.
+     - | I love my mother
+       | because she suffers for me,
+       | but not, my sweet love,
+       | as much as I love you.
+
+   * - | Μα 'γώ μικρή μου σ’ αγαπώ
+       | μα 'σύ δεν το κατέχεις,
+       | να 'θελα σου το πει κανείς
+       | Φίλο θελά τον έχεις.
+     - | But I love you, my little one
+       | but you don't understand it,
+       | I wish someone would tell you
+       | that you have a friend.
+
+Sources
+--------
 
 1. https://www.artsandthecity.gr/stixoi/τη-μάνα-μου-την-αγαπώ/
