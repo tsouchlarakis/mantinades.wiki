@@ -11,6 +11,17 @@ Lyrics
 ------
 
 .. list-table::
+
+ * - **HEADER1**
+   - **HEADER2**
+   - **HEADER3**
+ * - TEXT 1
+   - | MULTILINE
+     | TEXT
+   - | MULTILINE
+     | TEXT 2
+
+.. list-table::
    :header-rows: 1
 
    * - Original
