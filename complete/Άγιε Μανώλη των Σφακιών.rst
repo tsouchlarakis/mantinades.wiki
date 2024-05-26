@@ -1,24 +1,32 @@
-## Recordings
+Recordings
+----------
 
-- [Νίκος Καρκάνης](https://youtu.be/Zedk_Kg69PY)
+- `Νίκος Καρκάνης <https://youtu.be/Zedk_Kg69PY>`_
 
-## Lyrics
+Lyrics
+------
 
-<table border="0">
-  <tr>
-    <td><b style="font-size:20px">Original</b></td>
-    <td><b style="font-size:20px">Translation</b></td>
-  </tr>
-  <tr>
-    <td>Άγιε Μανώλη των Σφακιών,<br>μεγάλε Ασκηφιώτη,<br>φέρε την στην αγκάλη μου,<br>την ακριβή τσι νιότη.</td>
-    <td>Saint Manoli of Sfakia,<br>great Askifioti, bring it to my embrace,<br>her precious youth.</td>
-  </tr>
-  <tr>
-    <td>Άγιε Μανώλη Σφακιανέ,<br>μεγάλο τ' όνομά σου.</td>
-    <td>Saint Manoli, Sfakian,<br>great is your name.</td>
-  </tr>
-</table>
+.. list-table::
+   :header-rows: 1
 
-## Sources
+   * - Original
+     - Translation
+
+   * - | Άγιε Μανώλη των Σφακιών
+       | μεγάλε Ασκηφιώτη,
+       | φέρε την στην αγκάλη μου
+       | την ακριβή τσι νιότη.
+     - | Saint Manoli of Sfakia
+       | great Askifioti,
+       | bring it to my embrace
+       | her precious youth.
+
+   * - | Άγιε Μανώλη Σφακιανέ,
+       | μεγάλο τ' όνομά σου.
+     - | Saint Manoli, Sfakian,
+       | great is your name.
+
+Sources
+-------
 
 1. https://deyteros.com/nikos-karkanis-agie-manoli/
