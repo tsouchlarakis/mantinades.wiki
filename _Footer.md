@@ -1,1 +1,1 @@
-This wiki is the brainchild of Andoni Sooklaris and Danaë Petroulakis, 2022-2023
+This wiki is the brainchild of Andoni Sooklaris, 2022-2024
