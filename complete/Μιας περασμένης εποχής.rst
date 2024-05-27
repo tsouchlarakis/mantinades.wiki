@@ -1,7 +1,7 @@
 Recordings
 ----------
 
-- `Μιχάλης Χαρκιολάκης <https://www.youtube.com/watch?v=Z3yka61MvWw>`_
+- `Μιχάλης Χαρκιολάκης (2021) <https://www.youtube.com/watch?v=Z3yka61MvWw>`_
 
 Lyrics
 ------
@@ -12,65 +12,79 @@ Lyrics
    * - Original
      - Translation
 
+   * - | Μιας περασμένης εποχής,
+       | ψάχνω τσι ευαισθησίες,
+       | που ήταν οι σχέσεις μπιστικές,
+       | και αθρώποι αισθηματίες.
+     - | Of a past time,
+       | I'm searching for emotions,
+       | when relationships were trusting,
+       | and people were sentimental.
 
+   * - | Που 'ναι ο καιρός που ελέγανε,
+       | το σ' αγαπώ στ' αλήθεια,
+       | και δυο αθρώποι εστένανε,
+       | φτωχά, μα τίμια σπίθια!
+     - | Where are the times where they used to say,
+       | 'I love you' for real,
+       | and two people together made,
+       | a poor but honest spark.
 
-Μιας περασμένης εποχής,
-ψάχνω τσι ευαισθησίες,
-που ήταν οι σχέσεις μπιστικές,
-και αθρώποι αισθηματίες.
-Of a past time,
-I'm searching for emotions,
-when relationships were trusting,
-and people were sentimental.
+   * - | Ήθελα να 'χα γεννηθεί,
+       | πολύ παλιά στη Κρήτη,
+       | που λέγανε το σ'αγαπώ,
+       | κι ανοίγανε και σπίτι.
+     - | I wish I were born,
+       | a long time ago in Crete,
+       | where they said 'I love you',
+       | and they opened their home.
 
-Που 'ναι ο καιρός που ελέγανε,
-το σ' αγαπώ στ' αλήθεια,
-και δυο αθρώποι εστένανε,
-φτωχά, μα τίμια σπίθια!
-Where are the times where they used to say,
-'I love you' for real,
-and two people together made,
-a poor but honest spark
+   * - | Εγώ είμαι άλλης εποχής,
+       | και γέννημα και θρέμμα,
+       | και όπου αγαπώ, καλά αγαπώ,
+       | κι όχι μαριολεμένα.
+     - | I’m of a different time,
+       | in birth and upbringing,
+       | and where I love, I love well,
+       | and not just in words.
 
-Ήθελα να 'χα γεννηθεί,
-πολύ παλιά στη Κρήτη,
-που λέγανε το σ'αγαπώ,
-κι ανοίγανε και σπίτι.
-I wish I were born,
-a long time ago in Crete,
-where they said 'I love you',
-and they opened their home.
+   * - | Εγώ αγαπώ με το παλιό,
+       | σεμνό πιτήδειο τρόπο,
+       | Και το χαλίσικο αίσθημα
+       | τω μπεσαλήδω αθρώπω.
+    -  |
+       |
+       |
+       |
 
-Εγώ είμαι άλλης εποχής,
-και γέννημα και θρέμμα,
-και όπου αγαπώ, καλά αγαπώ,
-κι όχι μαριολεμένα.
-I’m of a different time,
-in birth and upbringing,
-and where I love, I love well,
-and not just in words.
+   * - | Εγώ αγαπώ με το παλιό,
+       | χαλίσικο τερτίπι,
+       | Κι αγάπες σα' τσι σημερνές,
+       | δε τσι λόγιαζω ντίπι.
+    -  |
+       |
+       |
+       |
 
-Εγώ αγαπώ με το παλιό,
-σεμνό πιτήδειο τρόπο,
-Και το χαλίσικο αίσθημα
-τω μπεσαλήδω αθρώπω.
+   * - | Εγώ αγαπώ με του παλιού,
+       | καιρού τσι ευαισθησίες,
+       | Κι αγάπες σα' τσι σημερνές,
+       | τσι θεωρώ αστείες.
+    -  |
+       |
+       |
+       |
 
+   * - | Εγίνηκε το σ'αγαπώ,
+       | μια λέξη σα' και τσ' άλλες,
+       | που μια φορά το λέγανε,
+       | οι αγάπες οι μεγάλες.
+    -  |
+       |
+       |
+       |
 
-Εγώ αγαπώ με το παλιό,
-χαλίσικο τερτίπι,
-Κι αγάπες σα' τσι σημερνές,
-δε τσι λόγιαζω ντίπι.
+Sources
+-------
 
-
-Εγώ αγαπώ με του παλιού,
-καιρού τσι ευαισθησίες,
-Κι αγάπες σα' τσι σημερνές,
-τσι θεωρώ αστείες.
-
-
-Εγίνηκε το σ'αγαπώ,
-μια λέξη σα' και τσ' άλλες,
-που μια φορά το λέγανε,
-οι αγάπες οι μεγάλες.
-
-
+1. Danaë Petroulakis

@@ -1,7 +1,7 @@
 Recordings
 ----------
 
--
+- `Αντώνης Μαρτάκης (2018) <https://www.youtube.com/watch?v=z4aS66J7Fxg>`_
 
 Lyrics
 ------
@@ -12,53 +12,61 @@ Lyrics
    * - Original
      - Translation
 
+   * - | Έλα, έλα μικρή μου λεμονιά μου,
+       | η λεμονιά που αγαπώ σ' άλλο μοιράσι πέφτει για,
+       | ένα κλαδί λεμονανθό θα με ποδώσει κλέφτη,
+       | έλα, έλα μικρή μου λεμονιά μου.
+     - | Come my little lemon tree,
+       | the lemon tree I love falls towards another’s share,
+       | a little lemon blossom branch will make me a thief,
+       | come my little lemon tree.
 
+   * - | Έλα, έλα μικρή μου λεμονιά μου,
+       | αυγή κι ηλιοβασίλεμα λεν ομορφιές του κόσμου,
+       | όσοι δεν εγνωρίσανε τα δυο σου μάθια φως μου,
+       | έλα, έλα μικρή μου λεμονιά μου.
+     - | Come my little lemon tree,
+       | sunrise and sunset they say are the beauties of earth,
+       | those who haven’t seen your two eyes my light,
+       | come my little lemon tree.
 
-Έλα, έλα μικρή μου λεμονιά μου,
-η λεμονιά που αγαπώ σ' άλλο μοιράσι πέφτει για,
-ένα κλαδί λεμονανθό θα με ποδώσει κλέφτη,
-έλα, έλα μικρή μου λεμονιά μου.
-Come my little lemon tree,
-the lemon tree I love falls towards another’s share,
-a little lemon blossom branch will make me a thief,
-come my little lemon tree.
+   * - | Έλα, έλα μικρή μου λεμονιά μου,
+       | δεντρί που σε καμάρωνα καθημερνή και σκόλη και,
+       | δα 'γυρες τσι κλώνους σου σε ξένο περιβόλι,
+       | έλα, έλα μικρή μου λεμονιά μου.
+     - | Come my little lemon tree,
+       | tree that i admired daily,
+       | and now you leaned your branches to another valley,
+       | come my little lemon tree.
 
-Έλα, έλα μικρή μου λεμονιά μου,
-αυγή κι ηλιοβασίλεμα λεν ομορφιές του κόσμου,
-όσοι δεν εγνωρίσανε τα δυο σου μάθια φως μου,
-έλα, έλα μικρή μου λεμονιά μου.
-Come my little lemon tree,
-sunrise and sunset they say are the beauties of earth,
-those who haven’t seen your two eyes my light,
-come my little lemon tree.
+   * - | Για το Θεό μανά μου,
+       | όσο περνάει ο καιρός η φλόγα μεγαλώνει.
+       | For God my mother,
+       | as time passes the flame grows.
+     - |
+       |
+       |
+       |
 
-Έλα, έλα μικρή μου λεμονιά μου,
-δεντρί που σε καμάρωνα καθημερνή και σκόλη και,
-δα 'γυρες τσι κλώνους σου σε ξένο περιβόλι,
-έλα, έλα μικρή μου λεμονιά μου.
-Come my little lemon tree,
-tree that i admired daily,
-and now you leaned your branches to another valley,
-come my little lemon tree.
+   * - | Καίει τα φύλλα τσι καρδιάς και το κορμί το λιώνει,
+       | Θα σ' αρνηθώ άμα θα δεις δύο φεγγάρια βράδυ.
+       | It burns the leaves of the heart and the body melts,
+       | I’ll only not love you if there are two moons in the night sky.
+     - |
+       |
+       |
+       |
 
-Για το Θεό μανά μου,
-όσο περνάει ο καιρός η φλόγα μεγαλώνει.
-For God my mother,
-as time passes the flame grows.
+   * - | Δυο ήλιους το ξημέρωμα να πορπατούν ομάδι,
+       | δεν είσαι αγάπη στην καρδιά προσωρινά βαλμένη,
+       | μα είσαι σ' ούλο το κορμί μηλιά μου ριζωμένη,
+       | μηλιά μου κιτρολεμονιά ρόδο και γιασεμί μου,
+       | ανασασμέ κι ανάσα μου και κάθε αναπνοή μου.
+     - | If you see two suns at dawn rising together,
+       | you’re not just a love in my heart temporarily
+       | you are my apple tree with roots in all of my body,
+       | my apple citrus apple tree rose and jasmine,
+       | you are my every breath.
 
-Καίει τα φύλλα τσι καρδιάς και το κορμί το λιώνει,
-Θα σ' αρνηθώ άμα θα δεις δύο φεγγάρια βράδυ.
-It burns the leaves of the heart and the body melts,
-I’ll only not love you if there are two moons in the night sky.
-
-Δυο ήλιους το ξημέρωμα να πορπατούν ομάδι,
-δεν είσαι αγάπη στην καρδιά προσωρινά βαλμένη,
-μα είσαι σ' ούλο το κορμί μηλιά μου ριζωμένη,
-μηλιά μου κιτρολεμονιά ρόδο και γιασεμί μου,
-ανασασμέ κι ανάσα μου και κάθε αναπνοή μου.
-If you see two suns at dawn rising together,
-you’re not just a love in my heart temporarily
-you are my apple tree with roots in all of my body,
-my apple citrus apple tree rose and jasmine,
-you are my every breath.
-
+Sources
+-------
